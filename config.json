@@ -1,7 +1,7 @@
 {
   "definitions": {
     "npm": {
-      "default": "11.4.2+sha1.6f1519a03f7e04023a957a22b812832d0c4a4b33",
+      "default": "12.2.3+sha1.89b6df9d73dd53916e4a0ccbc01d6f9ce8837933",
       "fetchLatestFrom": {
         "type": "npm",
         "package": "npm"
@@ -38,7 +38,7 @@
       }
     },
     "pnpm": {
-      "default": "10.13.1+sha1.aa8c167c4509c97519542ef77a09e4b8ab59fb6a",
+      "default": "12.30.1+sha1.5b54cd81392f52e24b4f6863be4ccb0a0bbff697",
       "fetchLatestFrom": {
         "type": "npm",
         "package": "pnpm"
@@ -96,13 +96,13 @@
       }
     },
     "yarn": {
-      "default": "1.22.22+sha1.ac34549e6aa8e7ead463a7407e1c7390f61a6610",
+      "default": "\"1.22.22+sha1.ac34549e6aa8e7ead463a7407e1c7390f61a6610\"",
       "fetchLatestFrom": {
         "type": "npm",
         "package": "yarn"
       },
       "transparent": {
-        "default": "4.9.2+sha224.b8e0b161ae590950fbda696e6f3ca071362768e5280c5fbfdadf064b",
+        "default": "4.19.0+sha224.7c7b647034fc301880fd77a79fdde08096c017d18e9aaff6aa182bad",
         "commands": [
           [
             "yarn",
@@ -155,6 +155,43 @@
           "commands": {
             "use": [
               "yarn",
+              "install"
+            ]
+          }
+        }
+      },
+      "bun": {
+        "default": "1.3.0"
+      }
+    },
+    "bun": {
+      "default": "1.5.0",
+      "fetchLatestFrom": {
+        "type": "npm",
+        "package": "@oven/bun-{platformTag}"
+      },
+      "transparent": {
+        "commands": [
+          [
+            "bun",
+            "init"
+          ]
+        ]
+      },
+      "ranges": {
+        "*": {
+          "url": "https://registry.npmjs.org/@oven/bun-{platformTag}/-/bun-{platformTag}-{}.tgz",
+          "bin": {
+            "bun": "bin/bun",
+            "bunx": "bin/bun"
+          },
+          "registry": {
+            "type": "npm",
+            "package": "@oven/bun-{platformTag}"
+          },
+          "commands": {
+            "use": [
+              "bun",
               "install"
             ]
           }
